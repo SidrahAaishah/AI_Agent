@@ -1,0 +1,10 @@
+---- Research Output -----
+Timestamp: 2025-09-17 17:16:39
+
+Topic: Silk
+Summary: Silk is a natural protein fiber, some forms of which can be woven into textiles. The protein fiber of silk is composed mainly of fibroin and is produced by certain insect larvae to form cocoons. The best-known silk is obtained from the cocoons of the larvae of the mulberry silkworm Bombyx mori reared in captivity (sericulture). 
+
+Wild silk is also harvested from several other insects, including the Antheraea genus. Silk is prized for its smoothness, luster, strength, and drape. It is used in clothing, bedding, and other products.
+Sources: https://en.wikipedia.org/wiki/Silk
+Tools_used: wikipedia, save_text_to_file
+
